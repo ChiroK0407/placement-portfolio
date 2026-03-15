@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///D:/Code/Portfolio-maker/templates/pages/index.jsx"],"sourcesContent":["export default function Home() {\r\n  return (\r\n    <div className=\"p-6 text-center\">\r\n      <h1 className=\"text-3xl font-bold mb-4\">Portfolio Maker</h1>\r\n      <p>Select a template:</p>\r\n      <ul className=\"mt-4 space-y-2\">\r\n        <li><a href=\"/developer\" className=\"text-blue-600 underline\">Developer Template</a></li>\r\n        <li><a href=\"/placement\" className=\"text-blue-600 underline\">Placement Template</a></li>\r\n        <li><a href=\"/research\" className=\"text-blue-600 underline\">Research Template</a></li>\r\n      </ul>\r\n    </div>\r\n  );\r\n}"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,qKAAC;QAAI,WAAU;;0BACb,qKAAC;gBAAG,WAAU;0BAA0B;;;;;;0BACxC,qKAAC;0BAAE;;;;;;0BACH,qKAAC;gBAAG,WAAU;;kCACZ,qKAAC;kCAAG,cAAA,qKAAC;4BAAE,MAAK;4BAAa,WAAU;sCAA0B;;;;;;;;;;;kCAC7D,qKAAC;kCAAG,cAAA,qKAAC;4BAAE,MAAK;4BAAa,WAAU;sCAA0B;;;;;;;;;;;kCAC7D,qKAAC;kCAAG,cAAA,qKAAC;4BAAE,MAAK;4BAAY,WAAU;sCAA0B;;;;;;;;;;;;;;;;;;;;;;;AAIpE"}}]
+}

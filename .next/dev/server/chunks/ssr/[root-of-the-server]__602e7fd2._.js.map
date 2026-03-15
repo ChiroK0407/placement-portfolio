@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/Code/Portfolio-maker/templates/pages/index.jsx"],"sourcesContent":["import { useEffect } from 'react';\r\nimport { useRouter } from 'next/router';\r\n\r\nexport default function Home() {\r\n  const router = useRouter();\r\n\r\n  useEffect(() => {\r\n    router.replace('/placement');\r\n  }, []);\r\n\r\n  return null;\r\n}"],"names":[],"mappings":";;;;AAAA;AACA;;;AAEe,SAAS;IACtB,MAAM,SAAS,IAAA,oIAAS;IAExB,IAAA,gHAAS,EAAC;QACR,OAAO,OAAO,CAAC;IACjB,GAAG,EAAE;IAEL,OAAO;AACT"}}]
+}

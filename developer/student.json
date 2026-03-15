@@ -1,0 +1,38 @@
+{
+  "name": "Chirodeep Roy",
+  "photo_url": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?cs=srgb&dl=pexels-pixabay-220453.jpg&fm=jpg",
+  "short_bio": "Third-year Chemical Engineering student passionate about ML-driven energy solutions.",
+  "links": {
+    "github": "https://github.com/chirodeep",
+    "linkedin": "https://linkedin.com/in/chirodeep",
+    "resume": "assets/resume.pdf",
+    "email": "chirodeep@example.com"
+  },
+  "skills": ["Python", "React", "TailwindCSS", "Machine Learning", "Chemical Process Simulation"],
+  "projects": [
+    {
+      "title": "Corrosion Mapping Dashboard",
+      "description": "Built India's first modern corrosion mapping dashboard using Streamlit.",
+      "tech_stack": ["Python", "Streamlit", "Pandas"],
+      "link": "https://github.com/chirodeep/corrosion-dashboard"
+    },
+    {
+      "title": "Penicillin Modelling API",
+      "description": "Developed an API to model penicillin production for academic submission.",
+      "tech_stack": ["Flask", "NumPy"],
+      "link": "https://github.com/chirodeep/penicillin-api"
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Research Intern",
+      "company": "IIT Kharagpur",
+      "duration": "May 2025 - July 2025",
+      "details": "Worked on hydrogen production from waste using ML models."
+    }
+  ],
+  "achievements": [
+    "Top 5 finalist in National Hackathon 2025",
+    "Published paper on ML-based hydrogen production"
+  ]
+}

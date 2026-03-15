@@ -1,0 +1,53 @@
+{
+  "name": "Akshay Bhatia",
+  "photo_url": "https://tse1.mm.bing.net/th/id/OIP.hCfHyL8u8XAbreXuaiTMQgHaHZ?rs=1&pid=ImgDetMain&o=7&rm=3",
+  "short_bio": "Final-year Chemical Engineering undergraduate seeking opportunities in data-driven process optimization and sustainable energy solutions.",
+  "links": {
+    "github": "https://github.com/chirodeep",
+    "linkedin": "https://linkedin.com/in/chirodeep",
+    "resume": "https://example.com/resume.pdf",
+    "email": "chirodeeproy@gmail.com"
+  },
+  "skills": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "Chemical Process Simulation",
+    "Data Visualization (Tableau, Matplotlib)",
+    "React",
+    "TailwindCSS"
+  ],
+  "projects": [
+    {
+      "title": "Corrosion Mapping Dashboard",
+      "description": "Developed a dashboard to visualize corrosion data for industrial pipelines, enabling predictive maintenance.",
+      "tech_stack": ["Python", "Streamlit", "Pandas"],
+      "link": "https://github.com/chirodeep/corrosion-dashboard"
+    },
+    {
+      "title": "Penicillin Production Modelling API",
+      "description": "Built an API to simulate penicillin production kinetics for academic and industrial use cases.",
+      "tech_stack": ["Flask", "NumPy"],
+      "link": "https://github.com/chirodeep/penicillin-api"
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Research Intern",
+      "company": "IIT Kharagpur",
+      "duration": "May 2025 - July 2025",
+      "details": "Worked on hydrogen production from waste using ML models; contributed to data preprocessing and model validation."
+    },
+    {
+      "role": "Process Engineering Intern",
+      "company": "Indian Oil Corporation",
+      "duration": "Jan 2025 - Mar 2025",
+      "details": "Assisted in process optimization studies, focusing on reducing energy consumption in refinery operations."
+    }
+  ],
+  "achievements": [
+    "Top 5 finalist in National Hackathon 2025",
+    "Published paper on ML-based hydrogen production in a peer-reviewed journal",
+    "Recipient of Jadavpur University Merit Scholarship (2023-2025)"
+  ]
+}
